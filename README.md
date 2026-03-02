@@ -1,1 +1,2 @@
-# hello-world-api
+# Ethan's Hello World API
+clear
